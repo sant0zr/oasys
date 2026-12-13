@@ -1,7 +1,6 @@
-use oasys_core::EditorBuffer;
-
 fn main() {
-    let editor = EditorBuffer::new("Welcome to Oasys!");
-
-    println!("{}", editor.as_string());
+    if let Err(error) = oasys_cli::run() {
+        oasys_cli::output::error(&error);
+        std::process::exit(1);
+    }
 }

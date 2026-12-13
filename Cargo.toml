@@ -1,6 +1,6 @@
 
 [workspace]
-members = ["crates/oasys-core"]
+members = ["crates/oasys-core", "crates/oasys-cli"]
 resolver = "2"
 
 [package]
@@ -9,4 +9,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-oasys-core = { path = "crates/oasys-core" }
+#oasys-core = { path = "crates/oasys-core" }
+oasys-cli = { path = "crates/oasys-cli" }
