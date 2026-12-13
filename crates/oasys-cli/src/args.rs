@@ -10,7 +10,6 @@ use std::path::PathBuf;
     after_help = "Run `oasys <COMMAND> --help` for more information about a command."
 )]
 pub struct Cli {
-    /// File or directory to open
     #[arg(value_name = "PATH")]
     pub path: Option<PathBuf>,
 

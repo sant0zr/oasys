@@ -21,8 +21,6 @@ pub fn run() -> Result<(), String> {
         },
     };
 
-    output::banner();
-
     match cli.command {
         Some(Commands::New { path }) => {
             commands::new::execute(&path)?;
@@ -40,6 +38,8 @@ pub fn run() -> Result<(), String> {
             if let Some(path) = cli.path {
                 commands::open::execute(&path)?;
             } else {
+                output::banner();
+
                 output::info("Welcome to Oasys.");
                 output::info("Use `oasys --help` to see available commands.");
             }
