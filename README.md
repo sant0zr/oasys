@@ -1,48 +1,49 @@
 # Oasys
 
 <p align="center">
-  <strong>A modern, standalone code editor for the terminal.</strong>
+  <strong>Um editor de código moderno e independente para o terminal.</strong>
 </p>
 
 <p align="center">
-  Built with Rust. Designed for developers.
+  Desenvolvido com Rust. Projetado para desenvolvedores.
 </p>
 
 ---
 
-## Overview
+## Visão Geral
 
-**Oasys** is a modern, standalone terminal-based code editor (TUI) built entirely with Rust.
+**Oasys** é um editor de código moderno, independente e baseado em terminal (TUI), desenvolvido inteiramente em Rust.
 
-Designed to provide a focused, efficient and customizable coding experience directly inside the terminal, Oasys aims to combine the simplicity of traditional terminal editors with the capabilities and usability of modern code editors.
+Projetado para proporcionar uma experiência de programação focada, eficiente e personalizável diretamente no terminal, o Oasys busca combinar a simplicidade dos editores tradicionais de terminal com os recursos e a usabilidade dos editores de código modernos.
 
-Its architecture is modular, with an independent editing engine designed to support future features such as syntax highlighting, language server integration, intelligent code completion and extensibility.
+Sua arquitetura é modular, com um mecanismo de edição independente, projetado para oferecer suporte a recursos futuros, como realce de sintaxe, integração com servidores de linguagem, preenchimento inteligente de código e extensibilidade.
 
-## Vision
+## Visão do Projeto
 
-The goal of Oasys is to create a terminal-native development environment that is:
+O objetivo do Oasys é criar um ambiente de desenvolvimento nativo do terminal que seja:
 
-- **Fast:** optimized for responsiveness and efficient text manipulation.
-- **Modern:** a clean and intuitive terminal interface.
-- **Standalone:** an independent editor, not dependent on another development environment.
-- **Extensible:** modular architecture designed for future integrations.
-- **Reliable:** predictable editing behavior and robust file handling.
+- **Rápido:** otimizado para oferecer alta capacidade de resposta e manipulação eficiente de texto.
+- **Moderno:** uma interface de terminal limpa e intuitiva.
+- **Independente:** um editor autônomo, sem depender de outro ambiente de desenvolvimento.
+- **Extensível:** arquitetura modular preparada para futuras integrações.
+- **Personalizavél:** totalmente personalizavel.
+- **Confiável:** comportamento previsível durante a edição e gerenciamento robusto de arquivos.
 
-## Technology Stack
+## Tecnologias Utilizadas
 
-| Technology | Purpose |
+| Tecnologia | Finalidade |
 |---|---|
-| Rust | Core programming language |
-| Ratatui | Terminal user interface |
-| Crossterm | Terminal interaction and input events |
-| Ropey | Efficient text buffer |
-| Tree-sitter | Code parsing and syntax highlighting |
-| Tokio | Asynchronous runtime |
-| Serde | Configuration serialization |
+| Rust | Linguagem principal de desenvolvimento |
+| Ratatui | Interface de usuário no terminal |
+| Crossterm | Interação com o terminal e captura de eventos de entrada |
+| Ropey | Buffer de texto eficiente |
+| Tree-sitter | Análise de código e realce de sintaxe |
+| Tokio | Ambiente de execução assíncrono |
+| Serde | Serialização de configurações |
 
-## Architecture
+## Arquitetura
 
-Oasys follows a modular architecture that separates the editing engine from the user interface and external integrations.
+O Oasys utiliza uma arquitetura modular que separa o mecanismo de edição da interface do usuário e das integrações externas.
 
 ```text
 oasys/
@@ -61,174 +62,101 @@ oasys/
     └── main.rs
 ```
 
-### Core Components
+### Componentes Principais
 
 **oasys-core**
 
-The foundation of the editor. Responsible for text manipulation, cursor management, selection, editing history and buffer operations.
+A fundação do editor. Responsável pela manipulação de texto, gerenciamento do cursor, seleção, histórico de edição e operações com buffers.
 
 **oasys-ui**
 
-Responsible for terminal rendering, layouts, components, user interaction and visual presentation.
+Responsável pela renderização no terminal, organização dos layouts, componentes, interação com o usuário e apresentação visual.
 
 **oasys-syntax**
 
-Handles code parsing, language support and syntax highlighting.
+Responsável pela análise de código, suporte a linguagens e realce de sintaxe.
 
 **oasys-lsp**
 
-Provides communication with Language Server Protocol implementations.
+Fornece a comunicação com implementações do Language Server Protocol (LSP).
 
 **oasys-terminal**
 
-Manages terminal-specific functionality and external command execution.
+Gerencia funcionalidades específicas do terminal e a execução de comandos externos.
 
-## Development Roadmap
+## Primeiros Passos
 
-Oasys is currently in its early development stage.
+### Requisitos
 
-### Phase 1 — Core Editor
-
-- [x] Initial Rust project
-- [x] Cargo workspace setup
-- [x] Core crate initialization
-- [x] Basic text buffer
-- [x] Cursor management
-- [x] Character insertion and deletion
-- [x] Basic cursor navigation
-- [ ] Text selection
-- [ ] Undo and redo
-- [ ] Editing transactions
-- [ ] Improved Unicode handling
-- [ ] Buffer optimization
-
-### Phase 2 — File Management
-
-- [ ] File opening
-- [ ] File saving
-- [ ] File modification tracking
-- [ ] Directory navigation
-- [ ] File encoding support
-- [ ] Line ending detection
-
-### Phase 3 — Terminal Interface
-
-- [ ] Ratatui integration
-- [ ] Editor viewport
-- [ ] Status bar
-- [ ] File explorer
-- [ ] File tabs
-- [ ] Command palette
-- [ ] Customizable themes
-
-### Phase 4 — Syntax Engine
-
-- [ ] Tree-sitter integration
-- [ ] Syntax highlighting
-- [ ] Language detection
-- [ ] Multiple language support
-- [ ] Code navigation
-
-### Phase 5 — Developer Experience
-
-- [ ] LSP integration
-- [ ] Code completion
-- [ ] Diagnostics
-- [ ] Code actions
-- [ ] Search and replace
-- [ ] Git integration
-- [ ] Integrated terminal
-
-### Phase 6 — Extensibility
-
-- [ ] Plugin architecture
-- [ ] User configuration
-- [ ] Custom keybindings
-- [ ] Extension management
-- [ ] Advanced customization
-
-## Getting Started
-
-### Requirements
-
-- Rust toolchain (stable)
+- Rust Toolchain (versão estável)
 - Cargo
 - Git
-- A compatible terminal emulator
+- Kitty Terminal
 
-### Installation
+### Instalação
 
-Clone the repository:
+Clone o repositório:
 
 ```bash
 git clone <repository-url>
 cd oasys
 ```
 
-Build the project:
+Compile o projeto:
 
 ```bash
 cargo build
 ```
 
-Run the project:
+Execute o projeto:
 
 ```bash
 cargo run
 ```
 
-### Development
+### Desenvolvimento
 
-Check the workspace:
+Verifique o workspace:
 
 ```bash
 cargo check
 ```
 
-Run tests:
+Execute os testes:
 
 ```bash
 cargo test
 ```
 
-Format the source code:
+Formate o código-fonte:
 
 ```bash
 cargo fmt
 ```
 
-Run Clippy:
+Execute o Clippy:
 
 ```bash
 cargo clippy --all-targets --all-features
 ```
 
-## Project Principles
+## Princípios do Projeto
 
-Oasys is being developed around a few fundamental principles:
+O desenvolvimento do Oasys é guiado por alguns princípios fundamentais:
 
-1. **Core independence:** the editing engine must not depend on the TUI.
-2. **Modularity:** each subsystem should have a clearly defined responsibility.
-3. **Performance:** data structures and algorithms should be selected with editing efficiency in mind.
-4. **Consistency:** editing operations should behave predictably.
-5. **Maintainability:** the codebase should remain easy to understand and extend.
+1. **Independência do núcleo:** o mecanismo de edição não deve depender da interface TUI.
+2. **Modularidade:** cada subsistema deve possuir uma responsabilidade claramente definida.
+3. **Desempenho:** estruturas de dados e algoritmos devem ser escolhidos considerando a eficiência durante a edição.
+4. **Consistência:** as operações de edição devem apresentar comportamentos previsíveis.
+5. **Manutenibilidade:** a base de código deve permanecer organizada, compreensível e fácil de expandir.
 
-## Project Status
+## Licença
 
-**Early Development — Pre-alpha**
-
-Oasys is actively being developed. Its core architecture and editing engine are still evolving.
-
-Features listed in the roadmap represent development goals and are not necessarily available yet.
-
-## License
-
-License not yet defined.
+MIT License
 
 ---
 
 <p align="center">
   <strong>Oasys</strong>
-  <br />
-  A focused environment for developers.
+  <br /> Um ambiente de desenvolvimento focado em desenvolvedores.
 </p>
